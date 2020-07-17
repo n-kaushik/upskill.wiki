@@ -1,7 +1,8 @@
 **Goal of the study**
 The goal of the study is to predict success of a candidate in a specific job-training program (Year Up) based on specific personal characteristics such as personal background, education, employment history, learning outcomes and cognitive traits. In order to make this prediction, we expect to benchmark candidate career trajectory and learning performance against market averages for similar candidate profiles available through a job-market database. A prediction model is subsequently expected to be built that can be tested against future student outcomes.
 
-**Expected learning **
+**Expected learning**
+
 We hope to understand factors that determine student success in a specific upskilling program. If one is able to reliably predict student outcomes - e.g. student drop off, student pass rate - then, two actions are possible: First, the organization can dedicate higher support to students likely to struggle in the program. This can be administered early in their journey to ensure success in program. Second, students can be recommended alternative programs where their probability of success is higher - both in terms of completing the program as well as securing a job.
 
 **Research design and procedures with subjects**
