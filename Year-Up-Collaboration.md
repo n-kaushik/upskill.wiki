@@ -25,9 +25,8 @@ Year up however will share data of its students with Stanford. We expect to rece
 
 **Data expected**
 
-From Year Up we expect to receive data on followng lines
+From Year Up we expect to receive data on the following categories
 
- 
 * Contract Event: This category of inputs tracks events and points tied to a student standard of behavioral/attitudinal conduct. Students earn points by meeting expectations or lose points by earning infractions. 
 * Contact: Each student has a contact record that serves as a “parent” to what could be multiple “engagements”. Some students apply to Year Up multiple times but do not enroll over the course of years and each time they apply they would have a separate engagement logged but always have one contact.
 * Engagement: where we store sociodemographic information, and descriptive information gathered during the admissions process (e.g., some educational, family, and criminal history)
@@ -44,11 +43,26 @@ From Year Up we expect to receive data on followng lines
 * Social Work: tracks student needs/issues/challenges and corresponding support provided by our student services teams during the program. Program inputs, like time spent, are captured as an ordinal variable.  Staff names are in this file to help calculate time spent with specific staff members.
 * Learning Community: descriptive information on the learning community (groups of usually ~40 students enrolled together) in which a student experienced the program
 
+We also expect to combine this data with the Burning Glass data to derive insights. 
+
+We have access to 15M resume data with the fields highlighted in annexure 1
+We also have job-postings data through 5 BGT’s APIs
+* Labor Insight API - How many jobs meet a specific criterion?  (e.g. employer, skill, geography)
+* Occupational profile API - Details of an occupation; (e.g. salary, #new jobs, skills, education)
+* Similarity API - Occupations with similar skills? Classify each skill - Base/ Software/Specialized? 
+* Career outcomes API - Feeder roles to a job? Next step roles from a job? 
+* Role pricing API - Marginal value of each skill? Pricing a candidate pay?
+
+The data largely represents the labor market. The only aberrations 
+* Low-paying  jobs are under-indexed by 9% compared to labor market composition
+* Specific sectors such healthcare and labor workers are under-represented; management and data analysis roles are over indexed in the dataset
+* College graduated students over-represented in resume data
+
  **IRB application details**
 * * IRB57480, Review Type: Expedited, Non-Medical
 * * Date applied:
 
-**Access to Data**
+**Terms of Access**
 
 Year Up
 * Company will provide Data to Stanford on an ongoing basis during the term of this Agreement, a period from: July 20, 2020 to July 20, 2021 (“Term”).  This data may be retained by Stanford for a period of 7 years. The Term may be extended only by advance written agreement of both parties.  
@@ -56,3 +70,21 @@ Year Up
 * Principal Investigator will be free to publish and otherwise publicly disclose the Results, so long as the Results show only aggregated information or estimated model parameters, and do not identify individual users in the dataset.  Individual behavior patterns may not be displayed in graphs or illustrations, nor may statistics about an individual be published. 
 * NDAs with Year Up and CITI training required for each researcher dealing wi
 
+Burning Glass Data
+The Deliverables:
+Subject to all terms of this Schedule and the Agreement, Burning Glass Technologies (BGT) will provide the BGT Unified API Suite, Labor Insight API and BGT Resume Data delivered as a flat file.
+
+This license allows for one academic paper but any number of published articles related to the Research Program conducted by Customer and any named coauthors on research projects. All other uses of the Deliverables are prohibited. 
+Applied Research Team Consulting Support:
+Burning Glass shall provide up to four (4) hours of consultative support to assist Customer with use of the above deliverables on research projects using the Burning Glass dataset.
+
+Timeframe:
+Customer shall receive access to the Deliverables within fourteen-days (14) days of Effective Date and may continue to access the Deliverables until the study is complete and an academic paper on the Research Program is published. Once the study is complete, Stanford will continue to have access to elements of the Deliverables that are stored by Stanford for the purpose of follow up analysis, audits and research that pertain to the Research Program.
+
+Scope of Use: 
+Subject to the terms and restrictions of the Agreement and this Schedule including full and proper citation and acknowledgement of source in accordance with the standards set forth Burning Glass Citation Standards, as may be updated from time to time, the data may be used solely by Customer to produce any number of published articles related to the Research Program conducted by Customer and any named coauthors on research projects using the Burning Glass dataset. 
+
+Burning Glass and its Applied Research team shall have rights to review and comment at least thirty (30) days prior to any publication or media release containing data or analysis included within, or derived from, the dataset. The rights for Burning Glass to review and comment on publications or media releases containing data or analysis included within, or derived from, the dataset will only extend to sections of the publication related to the dataset and will only be for the purposes of ensuring accurate representation and interpretation of the dataset and underlying processes used to generate it.
+
+Intellectual Property Rights:
+For the avoidance of doubt, any derived work product generated exclusively by Customer from its use of the Deliverables and not already part of the Deliverables shall be defined and deemed to be the sole and exclusive property of Customer.
