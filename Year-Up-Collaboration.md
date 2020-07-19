@@ -70,22 +70,3 @@ Year Up
 * Principal Investigator will be free to publish and otherwise publicly disclose the Results, so long as the Results show only aggregated information or estimated model parameters, and do not identify individual users in the dataset.  Individual behavior patterns may not be displayed in graphs or illustrations, nor may statistics about an individual be published. 
 * NDAs with Year Up and CITI training required for each researcher dealing wi
 
-Burning Glass Data
-
-The Deliverables:
-Subject to all terms of this Schedule and the Agreement, Burning Glass Technologies (BGT) will provide the BGT Unified API Suite, Labor Insight API and BGT Resume Data delivered as a flat file.
-
-This license allows for one academic paper but any number of published articles related to the Research Program conducted by Customer and any named coauthors on research projects. All other uses of the Deliverables are prohibited. 
-Applied Research Team Consulting Support:
-Burning Glass shall provide up to four (4) hours of consultative support to assist Customer with use of the above deliverables on research projects using the Burning Glass dataset.
-
-Timeframe:
-Customer shall receive access to the Deliverables within fourteen-days (14) days of Effective Date and may continue to access the Deliverables until the study is complete and an academic paper on the Research Program is published. Once the study is complete, Stanford will continue to have access to elements of the Deliverables that are stored by Stanford for the purpose of follow up analysis, audits and research that pertain to the Research Program.
-
-Scope of Use: 
-Subject to the terms and restrictions of the Agreement and this Schedule including full and proper citation and acknowledgement of source in accordance with the standards set forth Burning Glass Citation Standards, as may be updated from time to time, the data may be used solely by Customer to produce any number of published articles related to the Research Program conducted by Customer and any named coauthors on research projects using the Burning Glass dataset. 
-
-Burning Glass and its Applied Research team shall have rights to review and comment at least thirty (30) days prior to any publication or media release containing data or analysis included within, or derived from, the dataset. The rights for Burning Glass to review and comment on publications or media releases containing data or analysis included within, or derived from, the dataset will only extend to sections of the publication related to the dataset and will only be for the purposes of ensuring accurate representation and interpretation of the dataset and underlying processes used to generate it.
-
-Intellectual Property Rights:
-For the avoidance of doubt, any derived work product generated exclusively by Customer from its use of the Deliverables and not already part of the Deliverables shall be defined and deemed to be the sole and exclusive property of Customer.
