@@ -28,22 +28,21 @@ Year up however will share data of its students with Stanford. We expect to rece
 From Year Up we expect to receive data on followng lines
 
  
-* * Contract Event: This category of inputs tracks events and points tied to a student standard of behavioral/attitudinal conduct. Students earn points by meeting expectations or lose points by earning infractions. 
-* * Contact: Each student has a contact record that serves as a “parent” to what could be multiple “engagements”. Some students apply to Year Up multiple times but do not enroll over the course of years and each time they apply they would have a separate engagement logged but always have one contact.
-* * Engagement: where we store sociodemographic information, and descriptive information gathered during the admissions process (e.g., some educational, family, and criminal history)
-* * Key Variables (for sorting) within the Engagement file include:
-> * * Channel 
-> * * Sites (of training – States that the student belongs to
-> * * Cohort (date of graduation)
-> * * Status ( Accepted (enrolled, fired/dropped, graduated), or Not Accepted.
-* * Higher Ed: post-program higher education placements/enrollments/degrees (tracked out to four months and 12 months after graduation at all sites; updated whenever possible for alumni from older cohorts using National Student Clearinghouse, or alumni engagement—surveys, summits, other touchpoints
-* * Apprenticeship: information on internship placements (i.e., the second six months of our yearlong program), locations, dates worked, billing rates
-* * Higher Education: meant to capture post-program higher education enrollment/completion outcomes 
-* * Employment: information regarding post-program jobs and employment outcomes (faithfully tracked out to 4 months after graduation at all sites, and now tracked out to 12 months at some sites)
-* * Lead: used by our primarily by our Marketing team but also the Enrollment team to track progress in the recruitment, admissions, and enrollment journey
-* * Risk Assessment: a risk/needs/asset assessment across 10 domains administered during admissions (i.e., initial assessment) and in some cases re-administered at later points of program (e.g., week 7) to reassess risk/needs/asset. Each domain is scored 0-4 with higher scores indicating greater risk by interviewers.
-* * Social Work: tracks student needs/issues/challenges and corresponding support provided by our student services teams during the program. Program inputs, like time spent, are captured as an ordinal variable.  Staff names are in this file to help calculate time spent with specific staff members.
-* * Learning Community: descriptive information on the learning community (groups of usually ~40 students enrolled together) in which a student experienced the program
+* Contract Event: This category of inputs tracks events and points tied to a student standard of behavioral/attitudinal conduct. Students earn points by meeting expectations or lose points by earning infractions. 
+* Contact: Each student has a contact record that serves as a “parent” to what could be multiple “engagements”. Some students apply to Year Up multiple times but do not enroll over the course of years and each time they apply they would have a separate engagement logged but always have one contact.
+* Engagement: where we store sociodemographic information, and descriptive information gathered during the admissions process (e.g., some educational, family, and criminal history)
+ * Key Variables (for sorting) within the Engagement file include:
+> * Channel 
+> * Sites (of training – States that the student belongs to
+> * Cohort (date of graduation)
+> * Status ( Accepted (enrolled, fired/dropped, graduated), or Not Accepted.\>  * Higher Ed: post-program higher education placements/enrollments/degrees (tracked out to four months and 12 months after graduation at all sites; updated whenever possible for alumni from older cohorts using National Student Clearinghouse, or alumni engagement—surveys, summits, other touchpoints
+ * Apprenticeship: information on internship placements (i.e., the second six months of our yearlong program), locations, dates worked, billing rates
+ * Higher Education: meant to capture post-program higher education enrollment/completion outcomes 
+* Employment: information regarding post-program jobs and employment outcomes (faithfully tracked out to 4 months after graduation at all sites, and now tracked out to 12 months at some sites)
+* Lead: used by our primarily by our Marketing team but also the Enrollment team to track progress in the recruitment, admissions, and enrollment journey
+* Risk Assessment: a risk/needs/asset assessment across 10 domains administered during admissions (i.e., initial assessment) and in some cases re-administered at later points of program (e.g., week 7) to reassess risk/needs/asset. Each domain is scored 0-4 with higher scores indicating greater risk by interviewers.
+* Social Work: tracks student needs/issues/challenges and corresponding support provided by our student services teams during the program. Program inputs, like time spent, are captured as an ordinal variable.  Staff names are in this file to help calculate time spent with specific staff members.
+* Learning Community: descriptive information on the learning community (groups of usually ~40 students enrolled together) in which a student experienced the program
 
  **IRB application details**
 * * IRB57480, Review Type: Expedited, Non-Medical
