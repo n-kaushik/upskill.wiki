@@ -71,6 +71,9 @@ Year Up
 * NDAs with Year Up and CITI training required for each researcher dealing wi
 
 Burning Glass Data
+***
+
+
 The Deliverables:
 Subject to all terms of this Schedule and the Agreement, Burning Glass Technologies (BGT) will provide the BGT Unified API Suite, Labor Insight API and BGT Resume Data delivered as a flat file.
 
