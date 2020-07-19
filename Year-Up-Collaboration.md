@@ -1,3 +1,12 @@
+**About YearUp**
+* Non-profit founded in 2000; 
+* 2019: 75M operating revenues (50% grants & contributions)
+* Trained over 28000 students across 16 locations; 19k completed, 6k drop off; 3k in progress
+* Train candidates without college education into business and technology admin roles
+* Traditionally been a 10 month program - 6 months in-person training + 4 months internship
+* Now moving to a 7 month virtual, self-paced program
+
+
 **Goal of the study**
 The goal of the study is to predict success of a candidate in a specific job-training program (Year Up) based on specific personal characteristics such as personal background, education, employment history, learning outcomes and cognitive traits. In order to make this prediction, we expect to benchmark candidate career trajectory and learning performance against market averages for similar candidate profiles available through a job-market database. A prediction model is subsequently expected to be built that can be tested against future student outcomes.
 
